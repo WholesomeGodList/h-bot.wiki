@@ -4,10 +4,12 @@ A lot has changed in the rewrite. Here's what's new.
 
 ## User-Side Changes
 *These are the changes that you can see and use.*
-\- Removed getpage and read. Both were pretty much novelty commands that nobody used.
-\- () around numbers no longer works. This was too commonly mistakenly used by people.
-\- Old random is removed. It was too expensive in terms of network connections.
+### Removals
+- Removed getpage and read. Both were pretty much novelty commands that nobody used.
+- () around numbers no longer works. This was too commonly mistakenly used by people.
+- Old random is removed. It was too expensive in terms of network connections.
 
+### Additions
 + **The bot can now be used in DMs.**
 + Support for the Wholesome God List.
 + Server-configurable prefixes.
