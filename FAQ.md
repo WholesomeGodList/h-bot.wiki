@@ -1,4 +1,13 @@
 # Frequently Asked Questions
+## Q: Why are shotacon and lolicon banned?
+Barring any moral/ethical standpoints, they are banned simply because they *violate Discord's terms of service.*
+
+If you would like to change that, talk to Discord, not me.
+
+The relevant snippet ([link here](https://discord.com/new/guidelines)):
+```
+You may not sexualize minors in any way. This includes sharing content or links which depict minors in a pornographic, sexually suggestive, or violent manner, and includes illustrated or digitally altered pornography that depicts minors (such as lolicon, shotacon, or cub). We report illegal content to the National Center for Missing and Exploited Children.
+```
 
 ## Q: How does this bot work?
 The bot webscrapes nhentai and uses the E-Hentai and Wholesome God List API to make requests about any sauce you request, then returns the results.
