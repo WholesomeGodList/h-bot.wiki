@@ -143,7 +143,7 @@ So I was talking with this person the other day, and they told me to look up [25
 ```
 Or you can also use:
 ```
-<258133> is my favorite doujin.
+{258133} is my favorite doujin.
 ```
 
 Note that this special formatting also works for Wholesome God List entries (but not for e-hentai).
@@ -158,7 +158,7 @@ Or you can also use:
 ```
 Or you can also use:
 ```
-I read <#1> last night and my heart nutted.
+I read {#1} last night and my heart nutted.
 ```
 
 ## Search Commands
