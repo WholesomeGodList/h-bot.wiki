@@ -2,11 +2,11 @@
 
 Table of Contents
 
-**[FAQ](placeholder)** - Frequently asked questions about the bot.
+**[FAQ](https://github.com/WholesomeGodList/h-bot/wiki/FAQ)** - Frequently asked questions about the bot.
 
 **[Changelog](placeholder)** - What's new in the rewrite.
 
-**[Usage](placeholder)** - How to use the bot, with examples.
+**[Commands](https://github.com/WholesomeGodList/h-bot/wiki/Commands)** - What all the commands do and how to use the bot, with examples.
 
 Useful Links:
  - **[The Wholesome Hentai God List](https://wholesomelist.com)**
