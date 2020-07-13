@@ -4,7 +4,7 @@ Table of Contents
 
 **[FAQ](https://github.com/WholesomeGodList/h-bot/wiki/FAQ)** - Frequently asked questions about the bot.
 
-**[Changelog](placeholder)** - What's new in the rewrite.
+**[Changelog](https://github.com/WholesomeGodList/h-bot/wiki/Changelog)** - What's new in the rewrite.
 
 **[Commands](https://github.com/WholesomeGodList/h-bot/wiki/Commands)** - What all the commands do and how to use the bot, with examples.
 
