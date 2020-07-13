@@ -59,6 +59,8 @@ Usage:
 ### setprefix
 Sets the prefix for this server.
 
+Also requires the MANAGE_SERVER permission.
+
 Usage:
 ```
 >setprefix [new prefix]
